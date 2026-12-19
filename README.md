@@ -4,10 +4,14 @@
 
 Trabalho com Python e gráficos vetoriais em projetos para simuladores. Uso testes automatizados para conferir a integridade dos arquivos e valido o encaixe das texturas diretamente no jogo.
 
-## [Santa Cruz 41527](https://github.com/heber704/santa-cruz-ets2)
+## [Santa Cruz | Euro Truck Simulator 2](https://github.com/heber704/santa-cruz-ets2)
 
-[![Scania Touring com a pintura Santa Cruz 41527 no Euro Truck Simulator 2](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/santa-cruz-41527.webp)](https://github.com/heber704/santa-cruz-ets2)
+Pinturas para os ônibus da DLC Coaches, com arte vetorial por carroceria e [verificação de integridade em Python](https://github.com/heber704/santa-cruz-ets2/blob/main/validar.py).
 
-Pintura para o Scania Touring HD de 12,9 m (4×2) da DLC Coaches. A arte vetorial acompanha os recortes das portas, janelas e compartimentos do veículo. Um script em Python verifica o pacote de distribuição e a textura DDS.
+[![Scania Touring HD · 12,9 m · 4×2 · 41527](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/scania/41527/imagens/santa-cruz-41527.webp)](https://github.com/heber704/santa-cruz-ets2/tree/main/scania/41527)
 
-[**Conhecer o projeto**](https://github.com/heber704/santa-cruz-ets2) · [Código de validação](https://github.com/heber704/santa-cruz-ets2/blob/main/validar.py) · [Baixar o mod](https://github.com/heber704/santa-cruz-ets2/releases/download/v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs)
+**41527** · Scania Touring HD · 12,9 m · 4×2 · [Baixar 1.0](https://github.com/heber704/santa-cruz-ets2/releases/download/v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs)
+
+[![Scania Touring HD · 13,7 m · 6×2/4 · 41528](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/scania/41528/imagens/santa-cruz-41528.webp)](https://github.com/heber704/santa-cruz-ets2/tree/main/scania/41528)
+
+**41528** · Scania Touring HD · 13,7 m · 6×2/4 · [Baixar 1.0](https://github.com/heber704/santa-cruz-ets2/releases/download/41528-v1.0/Santa_Cruz_41528_Touring_137_6x2_1.0.scs)
