@@ -8,6 +8,6 @@ Trabalho com Python e gráficos vetoriais em projetos para simuladores. Uso test
 
 [![Scania Touring com a pintura Santa Cruz 41527 no Euro Truck Simulator 2](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/santa-cruz-41527.webp)](https://github.com/heber704/santa-cruz-ets2)
 
-Pintura para o Scania Touring de 12,9 m da DLC Coaches. A arte vetorial acompanha os recortes das portas, janelas e compartimentos do veículo. Um script em Python verifica o pacote de distribuição e a textura DDS.
+Pintura para o Scania Touring HD de 12,9 m (4×2) da DLC Coaches. A arte vetorial acompanha os recortes das portas, janelas e compartimentos do veículo. Um script em Python verifica o pacote de distribuição e a textura DDS.
 
-[**Conhecer o projeto**](https://github.com/heber704/santa-cruz-ets2) · [Código de validação](https://github.com/heber704/santa-cruz-ets2/blob/main/validar.py) · [Baixar o mod](https://github.com/heber704/santa-cruz-ets2/raw/refs/heads/main/Santa_Cruz_41527_1.0.scs)
+[**Conhecer o projeto**](https://github.com/heber704/santa-cruz-ets2) · [Código de validação](https://github.com/heber704/santa-cruz-ets2/blob/main/validar.py) · [Baixar o mod](https://github.com/heber704/santa-cruz-ets2/releases/download/v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs)
